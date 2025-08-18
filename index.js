@@ -6,19 +6,38 @@ this.nome = nome;
 }
 atacar()  
 {
-console.log(*${this.nome) está atacando. );
+console.log(`${this.nome} está atacando.` );
+
+}
+}
 // Classes filhas (Herança)
-class Guerreiro extends Personagem 1
-atacar 1
-console.log(${this.nome} ataca com espada!');
+class Guerreiro extends Personagem {
+
+atacar() {
+console. log(`${this.nome} lança uma espada!`);
+
+}
+}
+
 class Mago extends Personagem {
-atacar() f
-console. log('${this.nome) lança um feitiço!*);
-// Aqui abaixo, você cria outra Classe filha
-// 
+atacar() {
+console.log(`${this.nome}lança um feitiço!`);
+}
+}
+
+class Arqueiro extends Personagem {
+atacar() {
+console.log(`${this.nome} flechada!`);
+}
+}
+
+
 // Polimorfismo
 const personagens = [
-new Guerreiro ("Arthur'),
+new Guerreiro ("Arthur"),
 new Mago ("Merlin"),
 new Arqueiro ("yevegeny")
 ];
+
+console.log(personagens);
+
